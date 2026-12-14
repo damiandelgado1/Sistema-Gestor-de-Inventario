@@ -21,13 +21,13 @@ product_data = Product(name=name, description=description, category=category, st
 supplier_data = Supplier(name=supplier)
 
 # Call the function for calculate the purchase price
-purchase_total_price_product = purchase_price(stock, price)
+total_purchase_price_product = purchase_price(stock, price)
 
 # Call the function for calculate the sale price
-sale_total_price_product = sale_price(stock, purchase_total_price_product, revenue)
+total_sale_price_product = sale_price(stock, total_purchase_price_product, revenue)
 
 # Call the function for calculate the inventory total value of the product
-total_inventory_value_product = total_inventory_value(stock, purchase_total_price_product)
+total_inventory_value_product = total_inventory_value(stock, total_purchase_price_product)
 
 # Display the product information
 print("")
@@ -47,6 +47,6 @@ print("")
 
 # Display the calculates of the purchase price, sale price and inventory total value
 print("CALCULOS DE PRECIOS")
-print(f"Precio Total de Compras del Producto: ${purchase_total_price_product}")
-print(f"Precio Total de Ventas del Producto: ${sale_total_price_product}")
+print(f"Precio Total de Compras del Producto: ${total_purchase_price_product}")
+print(f"Precio Total de Ventas del Producto: ${total_sale_price_product}")
 print(f"Valor Total de Inventario del Producto: ${total_inventory_value_product}")
